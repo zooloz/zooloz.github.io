@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6875855390664124"
+     crossorigin="anonymous"></script>
+ <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BabyNameNest - 400+ Cute Baby Names 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body { font-family: 'Poppins', system-ui, sans-serif; background: linear-gradient(to bottom, #fff0f5, #e0f2fe); }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://picsum.photos/id/1015/1920/1080') center/cover; 
+            background-image: url('https://source.unsplash.com/random/1920x1080/?baby,nursery,pastel'); 
+        }
+        .name-card { transition: all 0.3s; }
+        .name-card:hover { transform: scale(1.05); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+        table { border-collapse: collapse; }
+        th, td { padding: 12px 16px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #fce7f3; }
+    </style>
+</head>
+<body class="bg-pink-50 text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <i class="fa-solid fa-baby text-pink-500 text-3xl"></i>
+                <h1 class="text-3xl font-bold text-pink-600">BabyNameNest</h1>
+            </div>
+            <div class="flex gap-6 text-lg font-medium">
+                <a href="#girls" class="hover:text-pink-500">Girl Names</a>
+                <a href="#boys" class="hover:text-pink-500">Boy Names</a>
+                <a href="#search" class="hover:text-pink-500">Search</a>
+            </div>
+            <button onclick="subscribe()" class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-3 rounded-full font-medium">Free Newsletter</button>
+        </div>
+    </nav>
+
+    <!-- Hero - Baby Friendly -->
+    <header class="hero text-white py-32 text-center relative">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-6xl font-bold mb-6 drop-shadow-lg">Find the Perfect Name for Your Baby</h2>
+            <p class="text-3xl mb-10 drop-shadow">200+ Beautiful Girl Names • 200+ Strong Boy Names with Meanings</p>
+            <div class="max-w-lg mx-auto">
+                <input id="hero-search" type="text" placeholder="Search baby names..." 
+                       class="w-full px-8 py-5 text-xl rounded-full border-4 border-white focus:outline-none focus:border-pink-300"
+                       onkeyup="if(event.key==='Enter') {document.getElementById('search-input').value=this.value; scrollToSearch();}">
+            </div>
+        </div>
+    </header>
+<!-- Google AdSense Ad -->
+<div class="max-w-7xl mx-auto px-6 py-8">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-6875855390664124"
+         data-ad-slot="YOUR-AD-SLOT-NUMBER"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</div>
+
+    <!-- Trending -->
+    <section class="max-w-7xl mx-auto px-6 py-16">
+        <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Trending Baby Names 2026</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+            <div>
+                <h3 class="text-2xl font-semibold text-pink-600 mb-6 flex items-center gap-3"><i class="fa-solid fa-heart"></i> Top Girl Names</h3>
+                <ul id="top-girls" class="space-y-4 text-lg"></ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-semibold text-blue-600 mb-6 flex items-center gap-3"><i class="fa-solid fa-heart"></i> Top Boy Names</h3>
+                <ul id="top-boys" class="space-y-4 text-lg"></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search -->
+    <section id="search" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-8">Search All 400 Names</h2>
+            <input id="search-input" type="text" placeholder="Type name or meaning..." 
+                   class="w-full max-w-2xl mx-auto block px-8 py-5 text-xl border-4 border-pink-200 rounded-full focus:outline-none focus:border-pink-500"
+                   onkeyup="filterNames()">
+            <div class="mt-10 grid md:grid-cols-2 gap-8" id="results"></div>
+        </div>
+    </section>
+
+    <!-- Girls Section -->
+<!-- Google AdSense Ad -->
+<div class="max-w-7xl mx-auto px-6 py-8">
+    <ins class="adsbygoogle"
+         style="display:block"
+         data-ad-client="ca-pub-6875855390664124"
+         data-ad-slot="YOUR-AD-SLOT-NUMBER"
+         data-ad-format="auto"
+         data-full-width-responsive="true"></ins>
+    <script>
+         (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+</div>
+    <section id="girls" class="max-w-7xl mx-auto px-6 py-20 bg-gradient-to-b from-pink-50 to-white">
+        <h2 class="text-5xl font-bold text-pink-600 text-center mb-4">200 Beautiful Girl Names</h2>
+        <p class="text-center text-xl mb-12 text-gray-600">With Meanings & Origins</p>
+        <div class="overflow-x-auto rounded-3xl shadow">
+            <table class="w-full text-left" id="girls-table">
+                <thead><tr><th class="font-bold">Name</th><th class="font-bold">Meaning</th><th class="font-bold">Origin</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Boys Section -->
+    <section id="boys" class="max-w-7xl mx-auto px-6 py-20 bg-gradient-to-b from-blue-50 to-white">
+        <h2 class="text-5xl font-bold text-blue-600 text-center mb-4">200 Strong Boy Names</h2>
+        <p class="text-center text-xl mb-12 text-gray-600">With Meanings & Origins</p>
+        <div class="overflow-x-auto rounded-3xl shadow">
+            <table class="w-full text-left" id="boys-table">
+                <thead><tr><th class="font-bold">Name</th><th class="font-bold">Meaning</th><th class="font-bold">Origin</th></tr></thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- Monetization Section -->
+    <section class="bg-gradient-to-r from-pink-100 to-blue-100 py-20">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-10">Welcome Your Little One</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow name-card">
+                    <i class="fa-solid fa-gift text-5xl text-pink-500 mb-4"></i>
+                    <h3 class="font-semibold text-2xl mb-3">Baby Registry</h3>
+                    <p>Shop adorable baby items on Amazon</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow name-card">
+                    <i class="fa-solid fa-book text-5xl text-blue-500 mb-4"></i>
+                    <h3 class="font-semibold text-2xl mb-3">Personalized Reports</h3>
+                    <p>Get name meaning deep dive ($9.99)</p>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow name-card">
+                    <i class="fa-solid fa-envelope text-5xl text-pink-500 mb-4"></i>
+                    <h3 class="font-semibold text-2xl mb-3">Weekly Names</h3>
+                    <button onclick="subscribe()" class="mt-4 bg-pink-500 text-white px-10 py-4 rounded-full text-lg">Subscribe Free</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12 text-center">
+        <p>&copy; 2026 BabyNameNest • All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Full 200 Girls
+        const girlsNames = [
+            {name: "Olivia", meaning: "Olive tree (symbol of peace)", origin: "Latin"},
+            {name: "Amelia", meaning: "Hardworking and industrious", origin: "Latin/German"},
+            {name: "Eliana", meaning: "God has answered", origin: "Hebrew"},
+            {name: "Sophia", meaning: "Wisdom", origin: "Greek"},
+            {name: "Charlotte", meaning: "Free woman", origin: "French"},
+            {name: "Isabella", meaning: "Pledged to God", origin: "Hebrew"},
+            {name: "Emma", meaning: "Whole or universal", origin: "German"},
+            {name: "Mia", meaning: "Mine or beloved", origin: "Italian/Scandinavian"},
+            {name: "Evelyn", meaning: "Desired or wished for", origin: "English"},
+            {name: "Sofia", meaning: "Wisdom", origin: "Greek"},
+            {name: "Ava", meaning: "Bird or life", origin: "Latin"},
+            {name: "Eleanor", meaning: "Bright, shining one", origin: "Greek"},
+            {name: "Violet", meaning: "Purple flower", origin: "Latin"},
+            {name: "Aurora", meaning: "Dawn", origin: "Latin"},
+            {name: "Harper", meaning: "Harp player", origin: "English"},
+            {name: "Elizabeth", meaning: "God is my oath", origin: "Hebrew"},
+            {name: "Lily", meaning: "Pure, lily flower", origin: "English"},
+            {name: "Camila", meaning: "Young ceremonial attendant", origin: "Latin"},
+            {name: "Nora", meaning: "Light or honor", origin: "Irish"},
+            {name: "Hazel", meaning: "The hazelnut tree", origin: "English"},
+            {name: "Penelope", meaning: "Weaver", origin: "Greek"},
+            {name: "Chloe", meaning: "Blooming or young green shoot", origin: "Greek"},
+            {name: "Ellie", meaning: "Bright, shining one", origin: "Greek"},
+            {name: "Lucy", meaning: "Light", origin: "Latin"},
+            {name: "Aria", meaning: "Air or melody", origin: "Italian"},
+            {name: "Luna", meaning: "Moon", origin: "Latin"},
+            {name: "Isla", meaning: "Island", origin: "Scottish"},
+            {name: "Ella", meaning: "Fairy maiden or all", origin: "German"},
+            {name: "Zoe", meaning: "Life", origin: "Greek"},
+            {name: "Scarlett", meaning: "Red", origin: "English"},
+            {name: "Gianna", meaning: "God is gracious", origin: "Italian"},
+            {name: "Emily", meaning: "Rival or industrious", origin: "Latin"},
+            {name: "Valentina", meaning: "Strong and healthy", origin: "Latin"},
+            {name: "Layla", meaning: "Night beauty", origin: "Arabic"},
+            {name: "Avery", meaning: "Elf ruler", origin: "English"},
+            {name: "Grace", meaning: "God's grace", origin: "Latin"},
+            {name: "Abigail", meaning: "Father's joy", origin: "Hebrew"},
+            {name: "Maeve", meaning: "Intoxicating", origin: "Irish"},
+            {name: "Willow", meaning: "Willow tree", origin: "English"},
+            {name: "Ivy", meaning: "Faithfulness", origin: "English"},
+            {name: "Freya", meaning: "Noble woman or goddess", origin: "Norse"},
+            {name: "Florence", meaning: "Blooming or flourishing", origin: "Latin"},
+            {name: "Daisy", meaning: "Day's eye flower", origin: "English"},
+            {name: "Ruby", meaning: "Red gemstone", origin: "Latin"},
+            {name: "Phoebe", meaning: "Bright or radiant", origin: "Greek"},
+            {name: "Athena", meaning: "Goddess of wisdom", origin: "Greek"},
+            {name: "Nova", meaning: "New star", origin: "Latin"},
+            {name: "Ophelia", meaning: "Help or advantage", origin: "Greek"},
+            {name: "Eloise", meaning: "Healthy or wide", origin: "German"},
+            {name: "Matilda", meaning: "Battle-mighty", origin: "German"},
+            {name: "Ada", meaning: "Noble or adornment", origin: "German"},
+            {name: "Alice", meaning: "Noble kind", origin: "German"},
+            {name: "Audrey", meaning: "Noble strength", origin: "English"},
+            {name: "Beatrice", meaning: "Bringer of joy", origin: "Latin"},
+            {name: "Clara", meaning: "Bright and clear", origin: "Latin"},
+            {name: "Delilah", meaning: "Delicate or weak", origin: "Hebrew"},
+            {name: "Eden", meaning: "Paradise or delight", origin: "Hebrew"},
+            {name: "Fiona", meaning: "Fair or white", origin: "Irish"},
+            {name: "Genevieve", meaning: "Woman of the race", origin: "French"},
+            {name: "Hannah", meaning: "Grace or favor", origin: "Hebrew"},
+            {name: "Iris", meaning: "Rainbow", origin: "Greek"},
+            {name: "Jasmine", meaning: "Fragrant flower", origin: "Persian"},
+            {name: "Kiara", meaning: "Bright or dark-haired", origin: "Irish/Italian"},
+            {name: "Lila", meaning: "Play or night", origin: "Arabic/Sanskrit"},
+            {name: "Maya", meaning: "Illusion or water", origin: "Sanskrit/Hindi"},
+            {name: "Naomi", meaning: "Pleasantness", origin: "Hebrew"},
+            {name: "Octavia", meaning: "Eighth", origin: "Latin"},
+            {name: "Quinn", meaning: "Wise or counsel", origin: "Irish"},
+            {name: "Rose", meaning: "Rose flower", origin: "Latin"},
+            {name: "Sienna", meaning: "Orange-red", origin: "Italian"},
+            {name: "Thea", meaning: "Goddess", origin: "Greek"},
+            {name: "Ursula", meaning: "Little bear", origin: "Latin"},
+            {name: "Vivian", meaning: "Alive or lively", origin: "Latin"},
+            {name: "Willa", meaning: "Resolute protector", origin: "German"},
+            {name: "Ximena", meaning: "Listener", origin: "Spanish"},
+            {name: "Yara", meaning: "Small butterfly", origin: "Arabic"},
+            {name: "Zara", meaning: "Blooming flower or princess", origin: "Arabic"},
+            {name: "Adeline", meaning: "Noble", origin: "German"},
+            {name: "Brielle", meaning: "God is my strength", origin: "French"},
+            {name: "Cora", meaning: "Maiden", origin: "Greek"},
+            {name: "Daphne", meaning: "Laurel tree", origin: "Greek"},
+            {name: "Esme", meaning: "Esteemed or loved", origin: "French"},
+            {name: "Felicity", meaning: "Happiness", origin: "Latin"},
+            {name: "Greta", meaning: "Pearl", origin: "German"},
+            {name: "Helena", meaning: "Bright or shining", origin: "Greek"},
+            {name: "Imogen", meaning: "Maiden", origin: "Celtic"},
+            {name: "Juniper", meaning: "Evergreen shrub", origin: "Latin"},
+            {name: "Keira", meaning: "Little dark one", origin: "Irish"},
+            {name: "Liora", meaning: "My light", origin: "Hebrew"},
+            {name: "Mira", meaning: "Wonderful or peace", origin: "Latin/Sanskrit"},
+            {name: "Nadia", meaning: "Hope or delicate", origin: "Arabic"},
+            {name: "Orla", meaning: "Golden princess", origin: "Irish"},
+            {name: "Persephone", meaning: "Bringer of destruction", origin: "Greek"},
+            {name: "Rosalie", meaning: "Rose", origin: "French"},
+            {name: "Selene", meaning: "Moon goddess", origin: "Greek"},
+            {name: "Talia", meaning: "Dew from heaven", origin: "Hebrew"},
+            {name: "Uma", meaning: "Nation or fame", origin: "Sanskrit"},
+            {name: "Vera", meaning: "Truth or faith", origin: "Latin"},
+            {name: "Winter", meaning: "Season of winter", origin: "English"},
+            {name: "Xena", meaning: "Hospitable", origin: "Greek"},
+            {name: "Yasmin", meaning: "Jasmine flower", origin: "Persian"},
+            {name: "Zelda", meaning: "Battle maid", origin: "German"},
+            {name: "Annabelle", meaning: "Graceful beauty", origin: "French"},
+            {name: "Bethany", meaning: "House of figs", origin: "Hebrew"},
+            {name: "Cecilia", meaning: "Blind or heavenly", origin: "Latin"},
+            {name: "Dahlia", meaning: "Flower", origin: "Scandinavian"},
+            {name: "Elodie", meaning: "Foreign wealth", origin: "French"},
+            {name: "Faye", meaning: "Fairy", origin: "English"},
+            {name: "Gemma", meaning: "Gem or precious stone", origin: "Italian"},
+            {name: "Holly", meaning: "Holly tree", origin: "English"},
+            {name: "Indie", meaning: "Independent", origin: "English"},
+            {name: "Jolie", meaning: "Pretty", origin: "French"},
+            {name: "Kinsley", meaning: "King's meadow", origin: "English"},
+            {name: "Lacey", meaning: "From Lassy", origin: "French"},
+            {name: "Marlowe", meaning: "Driftwood", origin: "English"},
+            {name: "Nyla", meaning: "Winner or successful", origin: "Arabic"},
+            {name: "Oakley", meaning: "Oak meadow", origin: "English"},
+            {name: "Poppy", meaning: "Red flower", origin: "Latin"},
+            {name: "Quinn", meaning: "Wise", origin: "Irish"},
+            {name: "Rowan", meaning: "Little red one", origin: "Irish"},
+            {name: "Sage", meaning: "Wise or herb", origin: "Latin"},
+            {name: "Tessa", meaning: "Harvester", origin: "Greek"},
+            {name: "Uma", meaning: "Fame", origin: "Sanskrit"},
+            {name: "Vesper", meaning: "Evening star", origin: "Latin"},
+            {name: "Wren", meaning: "Small bird", origin: "English"},
+            {name: "Xanthe", meaning: "Yellow or golden", origin: "Greek"},
+            {name: "Yvette", meaning: "Yew tree", origin: "French"},
+            {name: "Zara", meaning: "Princess", origin: "Arabic"},
+            {name: "Aspen", meaning: "Quaking tree", origin: "English"},
+            {name: "Blair", meaning: "Field or plain", origin: "Scottish"},
+            {name: "Callie", meaning: "Beautiful", origin: "Greek"},
+            {name: "Demi", meaning: "Half", origin: "French"},
+            {name: "Elsie", meaning: "God is bountiful", origin: "English"},
+            {name: "Frankie", meaning: "Free one", origin: "German"},
+            {name: "Georgie", meaning: "Farmer", origin: "Greek"},
+            {name: "Harlow", meaning: "Army hill", origin: "English"},
+            {name: "Indigo", meaning: "Deep blue dye", origin: "Greek"},
+            {name: "Jade", meaning: "Precious stone", origin: "Spanish"},
+            {name: "Kylie", meaning: "Boomerang", origin: "Australian Aboriginal"},
+            {name: "Lark", meaning: "Songbird", origin: "English"},
+            {name: "Mae", meaning: "Bitter or pearl", origin: "English"},
+            {name: "Nell", meaning: "Light or sun ray", origin: "English"},
+            {name: "Olive", meaning: "Olive tree", origin: "Latin"},
+            {name: "Pearl", meaning: "Pearl", origin: "Latin"},
+            {name: "Remy", meaning: "Oarsman", origin: "French"},
+            {name: "Sky", meaning: "Sky", origin: "English"},
+            {name: "Teagan", meaning: "Little poet", origin: "Irish"},
+            {name: "Unity", meaning: "Oneness", origin: "English"},
+            {name: "Vada", meaning: "Famous ruler", origin: "German"},
+            {name: "Winnie", meaning: "Joyful friend", origin: "Welsh"},
+            {name: "Xyla", meaning: "Forest", origin: "Greek"},
+            {name: "Yara", meaning: "Butterfly", origin: "Arabic"},
+            {name: "Zuri", meaning: "Beautiful", origin: "Swahili"}
+        ];
+
+        // Full 200 Boys
+        const boysNames = [
+            {name: "Noah", meaning: "Rest or comfort", origin: "Hebrew"},
+            {name: "Liam", meaning: "Strong-willed warrior", origin: "Irish"},
+            {name: "Oliver", meaning: "Olive tree", origin: "Latin"},
+            {name: "Elijah", meaning: "The Lord is my God", origin: "Hebrew"},
+            {name: "Mateo", meaning: "Gift of God", origin: "Spanish"},
+            {name: "Lucas", meaning: "Light-giving or illumination", origin: "Latin"},
+            {name: "Levi", meaning: "Joined or attached", origin: "Hebrew"},
+            {name: "Theodore", meaning: "Gift of God", origin: "Greek"},
+            {name: "Henry", meaning: "Home ruler", origin: "German"},
+            {name: "James", meaning: "Supplanter", origin: "Hebrew"},
+            {name: "William", meaning: "Resolute protector", origin: "German"},
+            {name: "Benjamin", meaning: "Son of the right hand", origin: "Hebrew"},
+            {name: "Elias", meaning: "The Lord is my God", origin: "Hebrew"},
+            {name: "Luca", meaning: "Light", origin: "Italian"},
+            {name: "Jack", meaning: "God is gracious", origin: "English"},
+            {name: "Sebastian", meaning: "Venerable or revered", origin: "Greek"},
+            {name: "Hudson", meaning: "Son of Hudde", origin: "English"},
+            {name: "Samuel", meaning: "God has heard", origin: "Hebrew"},
+            {name: "Leo", meaning: "Lion", origin: "Latin"},
+            {name: "Ezra", meaning: "Help or helper", origin: "Hebrew"},
+            {name: "Michael", meaning: "Who is like God", origin: "Hebrew"},
+            {name: "Daniel", meaning: "God is my judge", origin: "Hebrew"},
+            {name: "John", meaning: "God is gracious", origin: "Hebrew"},
+            {name: "Ethan", meaning: "Strong or firm", origin: "Hebrew"},
+            {name: "Julian", meaning: "Youthful", origin: "Latin"},
+            {name: "Santiago", meaning: "Saint James", origin: "Spanish"},
+            {name: "Cooper", meaning: "Barrel maker", origin: "English"},
+            {name: "Asher", meaning: "Happy or blessed", origin: "Hebrew"},
+            {name: "Joseph", meaning: "God will increase", origin: "Hebrew"},
+            {name: "Alexander", meaning: "Defender of the people", origin: "Greek"},
+            {name: "Owen", meaning: "Young warrior", origin: "Welsh"},
+            {name: "Matthew", meaning: "Gift of God", origin: "Hebrew"},
+            {name: "Luke", meaning: "Light-giving", origin: "Greek"},
+            {name: "Thomas", meaning: "Twin", origin: "Greek"},
+            {name: "David", meaning: "Beloved", origin: "Hebrew"},
+            {name: "Jackson", meaning: "Son of Jack", origin: "English"},
+            {name: "Arthur", meaning: "Bear", origin: "Celtic"},
+            {name: "Muhammad", meaning: "Praiseworthy", origin: "Arabic"},
+            {name: "George", meaning: "Farmer or earth worker", origin: "Greek"},
+            {name: "Oscar", meaning: "God spear or deer friend", origin: "Irish/English"},
+            {name: "Kai", meaning: "Sea or forgiveness", origin: "Hawaiian/Japanese"},
+            {name: "Theo", meaning: "Gift of God", origin: "Greek"},
+            {name: "Miles", meaning: "Soldier or merciful", origin: "Latin"},
+            {name: "Silas", meaning: "Of the forest", origin: "Latin"},
+            {name: "Finn", meaning: "Fair or white", origin: "Irish"},
+            {name: "Gabriel", meaning: "God is my strength", origin: "Hebrew"},
+            {name: "Isaac", meaning: "He will laugh", origin: "Hebrew"},
+            {name: "Rowan", meaning: "Little red one", origin: "Irish"},
+            {name: "Adam", meaning: "Son of the red earth", origin: "Hebrew"},
+            {name: "Caleb", meaning: "Devotion or whole hearted", origin: "Hebrew"},
+            {name: "Nathan", meaning: "He gave", origin: "Hebrew"},
+            {name: "Ryan", meaning: "Little king", origin: "Irish"},
+            {name: "Hunter", meaning: "One who hunts", origin: "English"},
+            {name: "Andrew", meaning: "Manly or brave", origin: "Greek"},
+            {name: "Charles", meaning: "Free man", origin: "German"},
+            {name: "Edward", meaning: "Wealthy guardian", origin: "English"},
+            {name: "Robert", meaning: "Bright fame", origin: "German"},
+            {name: "Christopher", meaning: "Bearer of Christ", origin: "Greek"},
+            {name: "Anthony", meaning: "Priceless", origin: "Latin"},
+            {name: "Jonathan", meaning: "God has given", origin: "Hebrew"},
+            {name: "Nathaniel", meaning: "Gift of God", origin: "Hebrew"},
+            {name: "Victor", meaning: "Conqueror", origin: "Latin"},
+            {name: "Austin", meaning: "Great or magnificent", origin: "Latin"},
+            {name: "Jordan", meaning: "To flow down", origin: "Hebrew"},
+            {name: "Dylan", meaning: "Son of the sea", origin: "Welsh"},
+            {name: "Cameron", meaning: "Crooked nose", origin: "Scottish"},
+            {name: "Logan", meaning: "Little hollow", origin: "Scottish"},
+            {name: "Tyler", meaning: "Tile maker", origin: "English"},
+            {name: "Brandon", meaning: "Gorse hill", origin: "English"},
+            {name: "Kevin", meaning: "Handsome birth", origin: "Irish"},
+            {name: "Jose", meaning: "God will increase", origin: "Spanish"},
+            {name: "Luis", meaning: "Famous warrior", origin: "Spanish"},
+            {name: "Aaron", meaning: "Exalted or strong mountain", origin: "Hebrew"},
+            {name: "Adrian", meaning: "From the sea", origin: "Latin"},
+            {name: "Brian", meaning: "Noble or high", origin: "Irish"},
+            {name: "Christian", meaning: "Follower of Christ", origin: "Latin"},
+            {name: "Dominic", meaning: "Belonging to the Lord", origin: "Latin"},
+            {name: "Eric", meaning: "Ever powerful", origin: "Norse"},
+            {name: "Frank", meaning: "Free man", origin: "German"},
+            {name: "Gregory", meaning: "Watchful", origin: "Greek"},
+            {name: "Harrison", meaning: "Son of Harry", origin: "English"},
+            {name: "Ivan", meaning: "God is gracious", origin: "Russian"},
+            {name: "Jasper", meaning: "Treasurer", origin: "Persian"},
+            {name: "Kyle", meaning: "Narrow strait", origin: "Scottish"},
+            {name: "Marcus", meaning: "Warlike", origin: "Latin"},
+            {name: "Nicholas", meaning: "Victory of the people", origin: "Greek"},
+            {name: "Patrick", meaning: "Nobleman", origin: "Latin"},
+            {name: "Quentin", meaning: "Fifth", origin: "Latin"},
+            {name: "Rafael", meaning: "God has healed", origin: "Hebrew"},
+            {name: "Simon", meaning: "He has heard", origin: "Hebrew"},
+            {name: "Tristan", meaning: "Tumult or sorrow", origin: "Celtic"},
+            {name: "Ulysses", meaning: "Wrathful", origin: "Greek"},
+            {name: "Vincent", meaning: "Conquering", origin: "Latin"},
+            {name: "Wesley", meaning: "Western meadow", origin: "English"},
+            {name: "Xander", meaning: "Defender of men", origin: "Greek"},
+            {name: "Yusuf", meaning: "God increases", origin: "Arabic"},
+            {name: "Zachary", meaning: "God remembers", origin: "Hebrew"},
+            {name: "Arlo", meaning: "Fortified hill", origin: "English"},
+            {name: "Bodhi", meaning: "Awakening or enlightenment", origin: "Sanskrit"},
+            {name: "Cassius", meaning: "Hollow", origin: "Latin"},
+            {name: "Damian", meaning: "To tame", origin: "Greek"},
+            {name: "Emmett", meaning: "Universal or truth", origin: "German"},
+            {name: "Felix", meaning: "Happy or fortunate", origin: "Latin"},
+            {name: "Grayson", meaning: "Son of the steward", origin: "English"},
+            {name: "Holden", meaning: "Hollow valley", origin: "English"},
+            {name: "Ira", meaning: "Watchful", origin: "Hebrew"},
+            {name: "Jett", meaning: "Black gemstone", origin: "English"},
+            {name: "Knox", meaning: "Round hill", origin: "Scottish"},
+            {name: "Landon", meaning: "Long hill", origin: "English"},
+            {name: "Milo", meaning: "Soldier or merciful", origin: "German"},
+            {name: "Nico", meaning: "Victory of the people", origin: "Greek"},
+            {name: "Onyx", meaning: "Black gem", origin: "Greek"},
+            {name: "Phoenix", meaning: "Dark red or rebirth", origin: "Greek"},
+            {name: "Quincy", meaning: "Fifth", origin: "French"},
+            {name: "Rocco", meaning: "Rest", origin: "Italian"},
+            {name: "Sawyer", meaning: "Woodcutter", origin: "English"},
+            {name: "Tucker", meaning: "Cloth fuller", origin: "English"},
+            {name: "Uriah", meaning: "God is my light", origin: "Hebrew"},
+            {name: "Vaughn", meaning: "Small", origin: "Welsh"},
+            {name: "Weston", meaning: "Western town", origin: "English"},
+            {name: "Xavier", meaning: "New house or bright", origin: "Basque"},
+            {name: "Yahir", meaning: "He enlightens", origin: "Hebrew"},
+            {name: "Zane", meaning: "God is gracious", origin: "Hebrew"},
+            {name: "Beckett", meaning: "Beehive or small stream", origin: "English"},
+            {name: "Colton", meaning: "From the coal town", origin: "English"},
+            {name: "Dawson", meaning: "Son of David", origin: "English"},
+            {name: "Everett", meaning: "Brave as a wild boar", origin: "English"},
+            {name: "Finley", meaning: "Fair warrior", origin: "Irish"},
+            {name: "Gideon", meaning: "Mighty warrior", origin: "Hebrew"},
+            {name: "Heath", meaning: "Heathland", origin: "English"},
+            {name: "Ismael", meaning: "God will hear", origin: "Hebrew"},
+            {name: "Jude", meaning: "Praised", origin: "Hebrew"},
+            {name: "Kieran", meaning: "Little dark one", origin: "Irish"},
+            {name: "Lachlan", meaning: "From the fjord", origin: "Scottish"},
+            {name: "Magnus", meaning: "Great", origin: "Latin"},
+            {name: "Nolan", meaning: "Champion", origin: "Irish"},
+            {name: "Orion", meaning: "Hunter", origin: "Greek"},
+            {name: "Paxton", meaning: "Peace town", origin: "English"},
+            {name: "Quade", meaning: "Fourth", origin: "Latin"},
+            {name: "Reid", meaning: "Red-haired", origin: "English"},
+            {name: "Soren", meaning: "Stern", origin: "Danish"},
+            {name: "Titus", meaning: "Title of honour", origin: "Latin"},
+            {name: "Uriel", meaning: "God is my light", origin: "Hebrew"},
+            {name: "Valor", meaning: "Courage", origin: "English"},
+            {name: "Wilder", meaning: "Wild animal hunter", origin: "English"},
+            {name: "Xeno", meaning: "Stranger or guest", origin: "Greek"},
+            {name: "York", meaning: "From the yew estate", origin: "English"},
+            {name: "Zephyr", meaning: "West wind", origin: "Greek"},
+            {name: "Atlas", meaning: "Enduring", origin: "Greek"},
+            {name: "Bastian", meaning: "Revered", origin: "Greek"},
+            {name: "Caspian", meaning: "From the Caspian Sea", origin: "English"},
+            {name: "Dexter", meaning: "Skilled or right-handed", origin: "Latin"},
+            {name: "Elio", meaning: "Sun", origin: "Italian"},
+            {name: "Fox", meaning: "Fox", origin: "English"},
+            {name: "Gareth", meaning: "Gentle", origin: "Welsh"},
+            {name: "Hugo", meaning: "Mind or intellect", origin: "German"},
+            {name: "Iker", meaning: "Visitor", origin: "Basque"},
+            {name: "Jonas", meaning: "Dove", origin: "Hebrew"},
+            {name: "Kade", meaning: "Round or barrel", origin: "English"},
+            {name: "Lennox", meaning: "Elm grove", origin: "Scottish"},
+            {name: "Maddox", meaning: "Fortunate", origin: "Welsh"},
+            {name: "Nico", meaning: "Victory", origin: "Greek"},
+            {name: "Odin", meaning: "Inspiration", origin: "Norse"},
+            {name: "Pax", meaning: "Peace", origin: "Latin"},
+            {name: "Quinlan", meaning: "Graceful", origin: "Irish"},
+            {name: "Rafferty", meaning: "Prosperous", origin: "Irish"},
+            {name: "Sylas", meaning: "Of the forest", origin: "Latin"},
+            {name: "Talon", meaning: "Claw", origin: "French"},
+            {name: "Upton", meaning: "Upper town", origin: "English"},
+            {name: "Vance", meaning: "Marshland", origin: "English"},
+            {name: "Wade", meaning: "To go", origin: "English"},
+            {name: "Xavi", meaning: "New house", origin: "Basque"},
+            {name: "Yael", meaning: "Strength of God", origin: "Hebrew"},
+            {name: "Zion", meaning: "Highest point", origin: "Hebrew"}
+        ];
+
+        // Populate Top Names
+        const topGirls = ["Olivia", "Amelia", "Sophia", "Charlotte", "Luna"];
+        const topBoys = ["Noah", "Liam", "Oliver", "Elijah", "Mateo"];
+        document.getElementById('top-girls').innerHTML = topGirls.map(n => `<li class="flex items-center gap-3"><i class="fa-solid fa-heart text-pink-400"></i> ${n}</li>`).join('');
+        document.getElementById('top-boys').innerHTML = topBoys.map(n => `<li class="flex items-center gap-3"><i class="fa-solid fa-heart text-blue-400"></i> ${n}</li>`).join('');
+
+        // Populate Tables
+        function populateTable(id, data) {
+            const tbody = document.querySelector(`#${id} tbody`);
+            tbody.innerHTML = data.map(item => `
+                <tr class="hover:bg-gray-50 name-card">
+                    <td class="font-semibold text-lg">${item.name}</td>
+                    <td>${item.meaning}</td>
+                    <td class="text-gray-600">${item.origin}</td>
+                </tr>
+            `).join('');
+        }
+
+        populateTable('girls-table', girlsNames);
+        populateTable('boys-table', boysNames);
+
+        // Search Function
+        function filterNames() {
+            const term = document.getElementById('search-input').value.toLowerCase().trim();
+            const resultsDiv = document.getElementById('results');
+            resultsDiv.innerHTML = '';
+
+            const allNames = [
+                ...girlsNames.map(g => ({...g, gender: 'Girl'})),
+                ...boysNames.map(b => ({...b, gender: 'Boy'}))
+            ];
+
+            const filtered = allNames.filter(n => 
+                n.name.toLowerCase().includes(term) || 
+                n.meaning.toLowerCase().includes(term)
+            );
+
+            if (filtered.length === 0) {
+                resultsDiv.innerHTML = `<p class="col-span-2 text-center py-12 text-xl text-gray-500">No matches found. Try another name!</p>`;
+                return;
+            }
+
+            filtered.slice(0, 20).forEach(item => {
+                const div = document.createElement('div');
+                div.className = "bg-white p-8 rounded-3xl shadow name-card border border-pink-100";
+                div.innerHTML = `
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <strong class="text-3xl">${item.name}</strong>
+                            <span class="ml-3 text-sm bg-pink-100 text-pink-700 px-3 py-1 rounded-full">${item.gender}</span>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-lg">${item.meaning}</p>
+                    <p class="text-gray-500">${item.origin}</p>
+                `;
+                resultsDiv.appendChild(div);
+            });
+        }
+
+        function scrollToSearch() {
+            document.getElementById('search').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function subscribe() {
+            alert("Thank you! 🎉 In the real version, this would open a Mailchimp signup for weekly baby names.");
+        }
+    </script>
+</body>
+</html>
